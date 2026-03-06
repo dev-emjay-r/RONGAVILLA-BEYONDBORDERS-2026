@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-Regular.woff2) format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-Medium.woff2) format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-SemiBold.woff2) format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-Bold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-poppins: "Poppins", san-serif;
+  --color-primary: #004225;
+  --color-secondary: #618264;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth scroll-p-16;
+  }
+  body {
+    @apply overflow-x-hidden font-poppins text-black/80 text-base bg-white;
+  }
+  .container {
+    @apply max-w-7xl w-full mx-auto px-4;
+  }
+  h1 {
+    @apply text-[clamp(2rem,6vw,3rem)] font-bold;
+  }
+  h2 {
+    @apply text-[clamp(1.5rem,5vw,2.5rem)] font-bold;
+  }
+  h3 {
+    @apply text-[clamp(1.25rem,4vw,2rem)] font-bold;
+  }
+  h4 {
+    @apply text-[clamp(1rem,3vw,1.75rem)] font-bold;
+  }
+  h5 {
+    @apply text-xl font-semibold;
+  }
+  h6 {
+    @apply text-lg font-semibold;
+  }
+}
+
+@layer components {
+  /* Header */
+  .headerNav {
+    ul {
+      @apply flex items-center gap-6
+             text-lg font-bold
+             justify-center;
+      li {
+        @apply cursor-pointer text-black/80 hover:text-primary duration-300;
+      }
+    }
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-block px-6 py-3 rounded-lg font-medium w-fit text-center duration-300;
+  }
+  .btn--primary {
+    @apply bg-primary text-white hover:bg-primary/90 h-fit;
+  }
+  /* Banner */
+  .homeBanner {
+    @apply h-screen grid grid-cols-2 items-center gap-8 text-white px-4 relative overflow-hidden;
+  }
+
+  .homeBanner::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../IMG/map.png");
+    background-size: auto 75%;
+    background-position: center right;
+    background-repeat: no-repeat;
+    z-index: -1;
+  }
+  .homeBanner__left {
+    @apply text-primary grid grid-cols-1 gap-6 justify-center items-center ; 
+  }
+  .homeBanner__right {
+    @apply grid gap-3;
+    grid-template-areas: "a b" "a c"; 
+
+  }
+  .grid-a {
+    grid-area: a;
+  }
+  .grid-b {
+    grid-area: b;
+  }
+    .grid-c {
+        grid-area: c;
+    }
+}
