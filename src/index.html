@@ -1,164 +1,396 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Beyond Borders</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="./output.css">
-</head>
-<body>
-    
-
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="shortcut icon" href="../favicon/favicon.ico" type="image/x-icon">
+  </head>
+  <body>
     <!-- Header -->
     <header class="bg-white shadow-md py-6">
-        <div class="container">
-            <div class="flex flex-row justify-between items-center">
-                <!-- Logo -->
-                 <a href="/"><img src="../IMG/logo.png" alt=""></a>
-                 <!-- Nav links -->
-                  <nav class="headerNav">
-                    <ul>
-                        <li><a href="#">Destination</a></li>
-                        <li><a href="#">Travel Plan</a></li>
-                        <li><a href="#">Inspiration</a></li>
-                    </ul>
-                  </nav>
-                  <a href="#" class="btn btn--primary">Sign In</a>
-            </div>
+      <div class="container">
+        <div class="flex flex-row justify-between items-center">
+          <!-- Logo -->
+          <a href="/"><img src="../IMG/logo.png" alt="" /></a>
+          <!-- Nav links -->
+          <nav class="headerNav">
+            <ul>
+              <li><a href="#">Destination</a></li>
+              <li><a href="#">Travel Plan</a></li>
+              <li><a href="#">Inspiration</a></li>
+            </ul>
+          </nav>
+          <a href="#" class="btn btn--primary">Sign In</a>
         </div>
+      </div>
     </header>
 
     <!-- Banner -->
     <section>
-        <div class="container">
-            <div class="homeBanner">
-                <!-- Left -->
-                <div class="homeBanner__left">
-                    <div class="relative">
-                        <h1 class="text-7xl font-bold">
-                        Uncover the World's <span class="text-secondary">Hidden</span> Wonders 
-                    </h1>
-                     <img src="../IMG/banner-line.png" alt="" class="object-fill absolute top-40 left-85">
-                    </div>
-                    <p>
-                        Find the unique moments and hidden gems that ignite
-unforgettable experiences. From rare encounters to remarkable
-destinations, we help you uncover the spark that turns every trip
-into a cherished story.
-                    </p>
-                    <!-- Bottom Content -->
-                    <div class="relative">
-                        <a href="#" class="btn btn--primary">Plan your trip</a>
-                        <img src="../IMG/airplane.png" alt="" class="absolute -top-30 left-50">
-                    </div>
-                </div>
-                <!-- Right (Grid) -->
-                 <div class="homeBanner__right">
-                    <img src="../IMG/banner1.png" alt="" class="grid-a">
-                    <img src="../IMG/banner2.png" alt="" class="grid-b">
-                    <img src="../IMG/banner3.png" alt="" class="grid-c">
-                 </div>
+      <div class="container">
+        <div class="homeBanner">
+          <!-- Left -->
+          <div class="homeBanner__left">
+            <div class="relative">
+              <h1 class="text-7xl font-bold">
+                Uncover the World's
+                <span class="text-secondary">Hidden</span> Wonders
+              </h1>
+              <img
+                src="../IMG/banner-line.png"
+                alt=""
+                class="object-fill absolute top-40 left-85"
+              />
             </div>
+            <p>
+              Find the unique moments and hidden gems that ignite unforgettable
+              experiences. From rare encounters to remarkable destinations, we
+              help you uncover the spark that turns every trip into a cherished
+              story.
+            </p>
+            <!-- Bottom Content -->
+            <div class="relative">
+              <a href="#" class="btn btn--primary">Plan your trip</a>
+              <img
+                src="../IMG/airplane.png"
+                alt=""
+                class="absolute -top-30 left-50"
+              />
+            </div>
+          </div>
+          <!-- Right (Grid) -->
+          <div class="homeBanner__right">
+            <img src="../IMG/banner1.png" alt="" class="grid-a" />
+            <img src="../IMG/banner2.png" alt="" class="grid-b" />
+            <img src="../IMG/banner3.png" alt="" class="grid-c" />
+          </div>
         </div>
+      </div>
     </section>
-    
+
     <!-- destination -->
-     <section class="bg-primary py-8">
-        <div class="container">
-            <h3 class="mb-6 text-white">Top Destinations</h3>
-            <!-- Wrapper -->
-            <div class="grid grid-cols-2 gap-8">   
-                <!-- left -->
-                 <div class="grid grid-cols-2">
-                    <!-- Card 1 -->
-                    <div class="w-full mx-auto relative overflow-hidden rounded-xl flex flex-col">
-                        <!-- Location Picture -->
-                        <img src="../IMG/destination-1.jpg" alt="">
-                        <!-- Location Name -->
-                        <div>
-                        <p>Golden Bridge, Ba Na Hills</p>
-                        <small>Vietnam</small>
-                        </div>
-                    </div>
-                    <!-- Card 2 -->
-                    
-                    <!-- Card 3 -->
-                    
-                    <!-- Card 4 -->
-                    
-                 </div>
-                 <!-- right -->
-                  <div class="destination__content">
-                    <p>
-                        Some of the world's most awe-inspiring destinations combine
-breathtaking natural beauty with remarkable architecture and rich
-history. One such place is the ** Golden Bridge ** in Bà Nà Hills, Vietnam.
-This spectacular bridge, held up by enormous stone hands, creates a
-surreal scene against the backdrop of mist-covered mountains and
-lush forests. It has quickly become a must-see for travelers seeking a
-mix of modern design and natural wonder. A short trip from this iconic
-bridge, the Ba Na Hills area also offers stunning panoramic views and
-the world's longest cable car ride, adding to the overall experience of
-this remarkable location.
-
-                    </p>
-                    <p>
-                        
-** Dubrovnik ** , Croatia, also stands out as a top destination, with its
-ancient city walls and vibrant old town. Known as the "Pearl of the
-Adriatic," Dubrovnik offers a step back in time, with cobblestone streets,
-centuries-old fortresses, and medieval architecture that have earned it
-UNESCO World Heritage status. The view from the city walls is nothing
-short of spectacular, providing a sweeping panorama of the turquoise
-sea and terracotta rooftops. Dubrovnik's charming atmosphere,
-coupled with its cultural and historical significance, makes it an ideal
-destination for history buffs and wanderers alike.
-
-For those seeking adventure and scenic thrills, the ** Sydney Harbour
-Bridge ** in Australia offers an exhilarating climb that rewards you with
-sweeping views of Sydney's iconic skyline, including the Opera House
-and the harbor. The climb provides a unique perspective of the city and
-its stunning waterfront. Meanwhile, in ** Cappadocia ** , Turkey, visitors
-can experience one of the most surreal landscapes on Earth. Taking a
-** hot air balloon ride ** at sunrise over the fairy chimneys and rock
-formations of Cappadocia offers a magical aerial view that's truly one
-of a kind. Whether you're looking for architectural marvels, historical
-landmarks, or unforgettable natural landscapes, these destinations
-promise experiences that will captivate and inspire.
-                    </p>
-                    <p>
-                        
-** Dubrovnik ** , Croatia, also stands out as a top destination, with its
-ancient city walls and vibrant old town. Known as the "Pearl of the
-Adriatic," Dubrovnik offers a step back in time, with cobblestone streets,
-centuries-old fortresses, and medieval architecture that have earned it
-UNESCO World Heritage status. The view from the city walls is nothing
-short of spectacular, providing a sweeping panorama of the turquoise
-sea and terracotta rooftops. Dubrovnik's charming atmosphere,
-coupled with its cultural and historical significance, makes it an ideal
-destination for history buffs and wanderers alike.
-
-For those seeking adventure and scenic thrills, the ** Sydney Harbour
-Bridge ** in Australia offers an exhilarating climb that rewards you with
-sweeping views of Sydney's iconic skyline, including the Opera House
-and the harbor. The climb provides a unique perspective of the city and
-its stunning waterfront. Meanwhile, in ** Cappadocia ** , Turkey, visitors
-can experience one of the most surreal landscapes on Earth. Taking a
-** hot air balloon ride ** at sunrise over the fairy chimneys and rock
-formations of Cappadocia offers a magical aerial view that's truly one
-of a kind. Whether you're looking for architectural marvels, historical
-landmarks, or unforgettable natural landscapes, these destinations
-promise experiences that will captivate and inspire.
-                    </p>
-                  </div>
+    <section class="bg-primary py-8">
+      <div class="container">
+        <h3 class="mb-6 text-white">Top Destinations</h3>
+        <!-- Wrapper -->
+        <div class="grid grid-cols-2 gap-8">
+          <!-- left -->
+          <div class="grid grid-cols-2 gap-4">
+            <!-- Card 1 -->
+            <div class="destinationCard">
+              <!-- Location Picture -->
+              <img
+                src="../IMG/destination-1.jpg"
+                alt=""
+                class="object-cover w-full h-full bg-primary/20"
+              />
+              <!-- Location Name -->
+              <div class="destinationCard__content">
+                <p>Golden Bridge, Ba Na Hills</p>
+                <small>Vietnam</small>
+              </div>
             </div>
+            <!-- Card 2 -->
+            <div class="destinationCard">
+              <!-- Location Picture -->
+              <img
+                src="../IMG/destination-2.jpg"
+                alt=""
+                class="object-cover w-full h-full bg-primary/20"
+              />
+              <!-- Location Name -->
+              <div class="destinationCard__content">
+                <p>Hot Air Balloon Cappadocia</p>
+                <small>Turkey</small>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="destinationCard">
+              <!-- Location Picture -->
+              <img
+                src="../IMG/destination-3.jpg"
+                alt=""
+                class="object-cover w-full h-full bg-primary/20"
+              />
+              <!-- Location Name -->
+              <div class="destinationCard__content">
+                <p>Dubvronik</p>
+                <small>Crotia</small>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="destinationCard">
+              <!-- Location Picture -->
+              <img
+                src="../IMG/destination-4.jpg"
+                alt=""
+                class="object-cover w-full h-full bg-primary/20"
+              />
+              <!-- Location Name -->
+              <div class="destinationCard__content">
+                <p>Sydney Harbour Bridge</p>
+                <small>Australia</small>
+              </div>
+            </div>
+          </div>
+          <!-- right -->
+          <div class="destination__content">
+            <p>
+              Some of the world's most awe-inspiring destinations combine
+              breathtaking natural beauty with remarkable architecture and rich
+              history. One such place is the ** Golden Bridge ** in Bà Nà Hills,
+              Vietnam. This spectacular bridge, held up by enormous stone hands,
+              creates a surreal scene against the backdrop of mist-covered
+              mountains and lush forests. It has quickly become a must-see for
+              travelers seeking a mix of modern design and natural wonder. A
+              short trip from this iconic bridge, the Ba Na Hills area also
+              offers stunning panoramic views and the world's longest cable car
+              ride, adding to the overall experience of this remarkable
+              location.
+            </p>
+            <p>
+              ** Dubrovnik ** , Croatia, also stands out as a top destination,
+              with its ancient city walls and vibrant old town. Known as the
+              "Pearl of the Adriatic," Dubrovnik offers a step back in time,
+              with cobblestone streets, centuries-old fortresses, and medieval
+              architecture that have earned it UNESCO World Heritage status. The
+              view from the city walls is nothing short of spectacular,
+              providing a sweeping panorama of the turquoise sea and terracotta
+              rooftops. Dubrovnik's charming atmosphere, coupled with its
+              cultural and historical significance, makes it an ideal
+              destination for history buffs and wanderers alike. For those
+              seeking adventure and scenic thrills, the ** Sydney Harbour Bridge
+              ** in Australia offers an exhilarating climb that rewards you with
+              sweeping views of Sydney's iconic skyline, including the Opera
+              House and the harbor. The climb provides a unique perspective of
+              the city and its stunning waterfront. Meanwhile, in ** Cappadocia
+              ** , Turkey, visitors can experience one of the most surreal
+              landscapes on Earth. Taking a ** hot air balloon ride ** at
+              sunrise over the fairy chimneys and rock formations of Cappadocia
+              offers a magical aerial view that's truly one of a kind. Whether
+              you're looking for architectural marvels, historical landmarks, or
+              unforgettable natural landscapes, these destinations promise
+              experiences that will captivate and inspire.
+            </p>
+            <p>
+              ** Dubrovnik ** , Croatia, also stands out as a top destination,
+              with its ancient city walls and vibrant old town. Known as the
+              "Pearl of the Adriatic," Dubrovnik offers a step back in time,
+              with cobblestone streets, centuries-old fortresses, and medieval
+              architecture that have earned it UNESCO World Heritage status. The
+              view from the city walls is nothing short of spectacular,
+              providing a sweeping panorama of the turquoise sea and terracotta
+              rooftops. Dubrovnik's charming atmosphere, coupled with its
+              cultural and historical significance, makes it an ideal
+              destination for history buffs and wanderers alike. For those
+              seeking adventure and scenic thrills, the ** Sydney Harbour Bridge
+              ** in Australia offers an exhilarating climb that rewards you with
+              sweeping views of Sydney's iconic skyline, including the Opera
+              House and the harbor. The climb provides a unique perspective of
+              the city and its stunning waterfront. Meanwhile, in ** Cappadocia
+              ** , Turkey, visitors can experience one of the most surreal
+              landscapes on Earth. Taking a ** hot air balloon ride ** at
+              sunrise over the fairy chimneys and rock formations of Cappadocia
+              offers a magical aerial view that's truly one of a kind. Whether
+              you're looking for architectural marvels, historical landmarks, or
+              unforgettable natural landscapes, these destinations promise
+              experiences that will captivate and inspire.
+            </p>
+          </div>
         </div>
-     </section>
+      </div>
+    </section>
+
+    <!-- Stories -->
+    <section class="py-16 bg-white">
+      <div class="container">
+        <h3 class="text-primary mb-6">Latest Stories</h3>
+        <!-- Wrapper -->
+        <div class="grid grid-cols-2 gap-3">
+          <!-- Left -->
+          <div>
+            <div class="">
+              <img
+                src="../IMG/stories.jpg"
+                alt=""
+                class="rounded-xl w-full h-[0.125] object-cover object-[25%_25%] aspect-video mb-6"
+              />
+            </div>
+            <h4 class="text-primary">
+              Los Angeles food & drink guide: 10 things to try in Los Angeles,
+              California
+            </h4>
+            <small class="mb-4">Aug 19, 2024 . 4min read</small>
+            <p class="text-primary">
+              It seems that in California, almost any problem can be solved with
+              a combination of avocados, yoga, and dogs: After all, food,
+              health, and ...
+            </p>
+          </div>
+          <!-- Right -->
+          <div class="stories-grid">
+            <!-- Story Container 1 -->
+            <div class="flex gap-3 w-fit">
+              <!-- Thumbnail -->
+              <img
+                src="../IMG/stories-1.png"
+                alt=""
+                class="stories-thumbnail"
+              />
+              <!-- Story Container Content -->
+              <div class="flex flex-col justify-center gap-2">
+                <small>Shopping</small>
+                <h4 class="text-primary">
+                  15 South London Markets You'll Love: Best Markets in South
+                  London
+                </h4>
+                <small>Aug 15.2024 . 6 min read</small>
+              </div>
+            </div>
+            <!-- Story Container 2 -->
+            <div class="flex gap-3">
+              <!-- Thumbnail -->
+              <img
+                src="../IMG/stories-2.png"
+                alt=""
+                class="stories-thumbnail"
+              />
+              <!-- Story Container Content -->
+              <div class="flex flex-col justify-center gap-2">
+                <small>Shopping</small>
+                <h4 class="text-primary">
+                  15 South London Markets You'll Love: Best Markets in South
+                  London
+                </h4>
+                <small>Aug 15.2024 . 6 min read</small>
+              </div>
+            </div>
+            <!-- Story Container 3 -->
+            <div class="flex gap-3">
+              <!-- Thumbnail -->
+              <img
+                src="../IMG/stories-3.jpg"
+                alt=""
+                class="stories-thumbnail"
+              />
+              <!-- Story Container Content -->
+              <div class="flex flex-col justify-center gap-2">
+                <small>Shopping</small>
+                <h4 class="text-primary">
+                  15 South London Markets You'll Love: Best Markets in South
+                  London
+                </h4>
+                <small>Aug 15.2024 . 6 min read</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Highlights -->
+    <section class="py-6 bg-primary text-white">
+      <div class="container">
+        <!-- Title -->
+        <h3 class="mb-8 text-4xl py-6">Beyond Borders Highlights</h3>
+        <!-- Wrapper -->
+        <div class="grid grid-cols-2">
+          <!-- Left -->
+          <div class="px-4">
+            <!-- Name -->
+            <div class="flex gap-4 mb-6">
+              <img
+                src="../IMG/highlight-thumbnail.webp"
+                alt=""
+                class="size-32 rounded-full"
+              />
+              <div class="flex flex-col justify-center">
+                <h4>Sellah Belle</h4>
+                <p>Dolores, Quezon</p>
+              </div>
+            </div>
+            <!-- Content -->
+            <div>
+              <h4 class="mb-4">An Unforgettable Journey Through Turkey</h4>
+              <p class="w-fit leading-8 text-lg">
+                Thanks to Beyond Bordera, my trip to Turkey was truly magical.
+                Their expert guides and insider tips led me to hidden gems and
+                must-see spots I would have missed otherwise. The suggested
+                itinerary made exploring Istanbul's vibrant streets and
+                Cappadocia's stunning landscapes effortless. I'm already looking
+                forward to my next adventure with Beyond Borders!
+              </p>
+            </div>
+          </div>
+          <!-- Right -->
+          <div class="grid grid-cols-[3fr_1fr_1fr] gap-8 h-128 ">
+            <!-- Grid 1 2/3 w-->
+            <!-- Column 1: 2/3 width -->
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="../IMG/highlight1.png"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+
+            <!-- Column 2: 1/3 width -->
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="../IMG/highlight2.png"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+
+            <!-- Column 3: 1/3 width -->
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="../IMG/highlight3.png"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CTA -->
+    <section class="py-16 bg-white text-white  bg-[url('../IMG/cta-img.png')] bg-cover bg-center">
+      <div class="container">
+        <div class="cta">
+          <div class="flex flex-col justify-center items-center gap-3">
+            <h3>Get Travel Inspiration Straight to Your Inbox</h3>
+            <!-- Subscribe Wrapper -->
+            <div class="flex gap-3">
+              <input type="text" name="" id="" placeholder="Email Address" class="bg-white text-black placeholder:text-black border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-xl w-full pr-24"/>
+              <button class="btn btn--primary">Subscribe</button>
+            </div>
+            <p>
+              Subscribe to our newsletter and exclusive promos. Read our
+              <a class="underline" href="#">Privacy Policy.</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- Footer -->
-    <footer>
-        
+
+    <footer class="bg-primary py-6">
+      <div class="container">
+        <p class="text-white">
+          Copyright &copy; 2025 Beyond Borders. All rights reserved.
+        </p>
+      </div>
     </footer>
     <script src="../js/index.js" type="module"></script>
-</body>
+  </body>
 </html>

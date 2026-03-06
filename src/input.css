@@ -116,4 +116,28 @@
     .grid-c {
         grid-area: c;
     }
+    .destinationCard {
+        @apply w-full mx-auto relative overflow-hidden rounded-xl flex flex-col before:content-[''] before:absolute before:inset-0 before:bg-black/50 before:z-1 before:pointer-events-none;
+    }
+    .destinationCard__content {
+        @apply absolute overflow-hidden bottom-0 left-0 w-full p-4  from-black/80 to-transparent text-white z-20;
+        p {
+            @apply font-bold;
+        }
+        small {
+            @apply font-light;
+        }
+    }
+    .destination__content {
+        @apply flex flex-col gap-6 text-white items-center py-6;
+    }
+    .stories-grid {
+      @apply flex flex-col items-center  gap-6;
+    }
+    .stories-thumbnail {
+        @apply size-50 rounded-xl object-cover aspect-square;
+    }
+    .cta {
+      @apply bg-[url('../IMG/cta-img.png')] bg-cover bg-center;
+    }
 }
